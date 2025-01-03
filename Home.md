@@ -45,23 +45,32 @@ We welcome contributions from the community!
 
 ### How to Contribute  
 1. Fork the repository:  
-   ``` bash git clone https://github.com/Gofaone315/MemerDevs.git ```
+```bash
+git clone https://github.com/Gofaone315/MemerDevs.git 
+```
 
-``` cd MemerDevs ```
+```bash
+cd MemerDevs
+```
 
 2. Create a branch for your feature or fix:
 
-``` git checkout -b feature-name ```
-
+```bash 
+git checkout -b feature-name
+```
 
 3. Make changes and commit them:
 
-``` git commit -m "Description of changes" ```
+```bash
+git commit -m "Description of changes" 
+```
 
 
 4. Push to your fork:
 
-``` git push origin feature-name ```
+```bash
+ git push origin feature-name 
+```
 
 
 5. Open a pull request on the main repository.
