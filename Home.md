@@ -1,5 +1,3 @@
-Updated MemerDevs GitHub Wiki Page
-
 # MemerDevs Wiki  
 
 Welcome to the **MemerDevs** GitHub Wiki! This is your comprehensive guide to everything about the MemerDevs project.  
