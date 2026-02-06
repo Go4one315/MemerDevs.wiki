@@ -89,9 +89,9 @@ Include detailed commit messages and pull request descriptions.
 
 ## Community and Support
 
-Explore our website: https://memerdevs.web.app
+Explore our website: https://memerdevs.com
 
-Support the project: [MemerDevs Patreon](https://patreon.com/MemerDevs)
+Support the project: [MemerDevs](https://github.com/sponsors/Gofaone315)
 
 Join the conversation and share your ideas!
 
