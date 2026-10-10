@@ -14,7 +14,7 @@ Welcome to the **MemerDevs** GitHub Wiki! This is your comprehensive guide to ev
 ---
 
 ## About MemerDevs  
-**MemerDevs** is a website designed for developers, programmers, and tech enthusiasts to share their experiences in a fun and engaging way—through memes. Whether you're debugging, coding, or just enjoying the developer community, MemerDevs brings laughter and learning together.  
+**MemerDevs** is a website designed for developers, programmers, and tech enthusiasts to share their experiences in a fun and engaging way through memes. Whether you're debugging, coding, or just enjoying the developer community, MemerDevs brings laughter and learning together.  
 
 ### Website  
 Visit MemerDevs: [https://memerdevs.com](https://memerdevs.com)  
@@ -44,7 +44,7 @@ We welcome contributions from the community!
 ### How to Contribute  
 1. Fork the repository:  
 ```bash
-git clone https://github.com/Gofaone315/MemerDevs.git 
+git clone https://github.com/Go4one315/MemerDevs.git 
 ```
 
 ```bash
@@ -91,7 +91,7 @@ Include detailed commit messages and pull request descriptions.
 
 Explore our website: https://memerdevs.com
 
-Support the project: [MemerDevs](https://github.com/sponsors/Gofaone315)
+Support the project: [MemerDevs](https://github.com/sponsors/Go4one315)
 
 Join the conversation and share your ideas!
 
